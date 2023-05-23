@@ -1,1 +1,1 @@
-# Welcome to the Delphi_StoreApp wiki!
+# STORE MANAGEMENT SOFTWARE
